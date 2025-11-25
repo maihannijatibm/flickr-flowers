@@ -1,0 +1,36 @@
+<div class="d-flex gap-2">
+  @for(button of buttons; track button) {
+  <button
+    type="button"
+    class="btn btn-{{button.color}}"
+    (click)="getFlowers(button)"
+    [innerText]="button.label"
+  ></button>
+  }
+</div>
+
+@let flowers = (flowers$ | async); @if (flowers) {
+<div class="container">
+  <div class="row g-3">
+    @for(flower of flowers; track flower) {
+
+    <div class="col-4">
+      <img
+        class="img-fluid"
+        [src]="
+          'https://live.staticflickr.com/' +
+          flower.server +
+          '/' +
+          flower.id +
+          '_' +
+          flower.secret +
+          '.jpg'
+        "
+        [alt]="flower.title"
+      />
+    </div>
+    }
+  </div>
+</div>
+
+}
