@@ -14,6 +14,7 @@ import { BehaviorSubject, iif, switchMap } from 'rxjs';
   imports: [CommonModule],
 })
 export class HomePage implements OnInit {
+  readonly FLICKR_URL = 'https://live.staticflickr.com/';
   private readonly _store = inject(Store);
 
   private readonly allFlowers$ = this._store.select(selectAllFlowers);

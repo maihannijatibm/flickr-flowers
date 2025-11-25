@@ -13,12 +13,12 @@
 <div class="container">
   <div class="row g-3">
     @for(flower of flowers; track flower) {
-
+    
     <div class="col-4">
       <img
         class="img-fluid"
         [src]="
-          'https://live.staticflickr.com/' +
+        FLICKR_URL  +
           flower.server +
           '/' +
           flower.id +

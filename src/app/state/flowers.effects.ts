@@ -1,6 +1,6 @@
 import { inject, Injectable } from '@angular/core';
 import { Actions, createEffect, ofType } from '@ngrx/effects';
-import { FlickrService } from '../services/flowers.service';
+import { FlickrService } from '../services/flickr.service';
 import { getAllFlowers, getAllFlowersSuccess, getFlowersByColor, getFlowersByColorSuccess } from './flowers.actions';
 import { catchError, map, mergeMap, of } from 'rxjs';
 import { Flower } from '../interfaces/flower.interface';
